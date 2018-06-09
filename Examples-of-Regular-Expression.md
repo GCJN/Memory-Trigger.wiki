@@ -85,4 +85,89 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
                 atTime(curYear, Integer.parseInt(temp[0]), Integer.parseInt(temp[1]), Integer.parseInt(temp[2]), Integer.parseInt(temp[3]));
         }
         return isExtracted;
+    }
+
+
+public void atTime(int y, int M, int d, int h, int m) {
+
+        calYear = y;
+        calMonth = M;
+        calDay = d;
+        calHour = h;
+        calMinute = m;
+
+        if (calHour >= 12) calA = "오후";
     }</code></pre>
+
+>### English(영어)
+<pre><code>
+public boolean checkExtract1(String searchTarget, String regex) //on May 4 at 3:50 p.m.
+{
+    Pattern pattern = Pattern.compile(regex);
+    Matcher matcher = pattern.matcher(searchTarget);
+    String result = "";
+    String[] temp = new String[4];
+
+    boolean ischeckedExtract = false;
+
+    while (matcher.find()) {
+        System.out.println("checkExtract1");
+
+        result = matcher.group(0);
+        result = result.replaceAll(" (a.m.|p.m.)", "");
+
+        temp = result.split(" ");
+
+        String[] temp_time = new String[2];
+        temp_time = temp[2].split(":");
+
+        String temp_regex = "(a.m.|p.m.)";
+        int ap = checkAMPM(searchTarget, temp_regex);
+
+        if (ap == 1) {
+            calA = "오전";
+            calYear = curYear;
+            calMonth = mMap.get(temp[0]);
+            calDay = Integer.parseInt(temp[1]);
+            calHour = Integer.parseInt(temp_time[0]) % 12;
+            calMinute = Integer.parseInt(temp_time[1]);
+        } else if (ap == 2) {
+            calA = "오후";
+            calYear = curYear;
+            calMonth = mMap.get(temp[0]);
+            calDay = Integer.parseInt(temp[1]);
+            calHour = Integer.parseInt(temp_time[0]) % 12 + 12;
+            calMinute = Integer.parseInt(temp_time[1]);
+        }
+
+        compareMonth();
+        changeDate();
+
+        ischeckedExtract = true;
+   
+    return ischeckedExtract;
+}
+
+
+public void compareMonth() {
+    if (curMonth * 43200 + curDay * 1440 + curHour * 60 + curMinute >= calMonth * 43200 + calDay * 1440 + calHour * 60 + calMinute) {
+        calYear = calYear + 1;
+    }
+}
+
+public void changeDate() {
+
+    calHour += calMinute / 60;
+    calMinute = calMinute % 60;
+
+    calDay += calHour / 24;
+    calHour = calHour % 24;
+
+    int day_num = days[curMonth];
+    calMonth += calDay == day_num ? 0 : calDay / day_num;
+    calDay = calDay % day_num == 0 ? day_num : calDay % day_num;
+
+    calYear += calMonth / 13;
+    calMonth = calMonth % 12 == 0 ? 12 : calMonth % 12;
+    calMonth = calMonth % 12 == 0 ? 12 : calMonth % 12;
+</pre></code>
