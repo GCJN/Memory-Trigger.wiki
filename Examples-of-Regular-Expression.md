@@ -101,8 +101,7 @@ public void atTime(int y, int M, int d, int h, int m) {
 
 >### English(영어)
 <pre><code>
-public boolean checkExtract1(String searchTarget, String regex) //on May 4 at 3:50 p.m.
-{
+public boolean checkExtract1(String searchTarget, String regex){
     Pattern pattern = Pattern.compile(regex);
     Matcher matcher = pattern.matcher(searchTarget);
     String result = "";
