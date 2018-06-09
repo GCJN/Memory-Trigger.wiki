@@ -10,30 +10,30 @@
 
 
 <pre><code>Date date = new Date();
-        SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
-        String tempTime = sdf.format(date);
-        String temp[] = tempTime.split(":");
+SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
+String tempTime = sdf.format(date);
+String temp[] = tempTime.split(":");
 
-        //Initialize Current Date
-        curYear = Integer.parseInt(temp[0]);
-        curMonth = Integer.parseInt(temp[1]);
-        curDay = Integer.parseInt(temp[2]);
-        curHour = Integer.parseInt(temp[3]);
-        curMinute = Integer.parseInt(temp[4]);
-        //curSecond = Integer.parseInt(temp[5]);
+//Initialize Current Date
+curYear = Integer.parseInt(temp[0]);
+curMonth = Integer.parseInt(temp[1]);
+curDay = Integer.parseInt(temp[2]);
+curHour = Integer.parseInt(temp[3]);
+curMinute = Integer.parseInt(temp[4]);
+curSecond = Integer.parseInt(temp[5]);
 
-        curA = temp[6]; //AM,PM
+curA = temp[6]; //AM,PM
 
-        //24 hours
-        if (curA.equals("오전") && curHour == 12) {
-            curHour = 0;
-        }
+//24 hours
+if (curA.equals("오전") && curHour == 12) {
+    curHour = 0;
+}
 
-        if (curA.equals("오후") && curHour == 12) {
-            curHour = 12;
-        } else if (curA.equals("오후")) {
-            curHour += 12;
-        }</code></pre>
+if (curA.equals("오후") && curHour == 12) {
+    curHour = 12;
+} else if (curA.equals("오후")) {
+    curHour += 12;
+}</code></pre>
 
 ### 2. Matching Regular Expression
 >### Korean(한국어)
