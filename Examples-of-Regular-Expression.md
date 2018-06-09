@@ -8,7 +8,6 @@
 >Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.<br/>
 >Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
 
-
 <pre><code>Date date = new Date();
 SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
 String tempTime = sdf.format(date);
@@ -36,6 +35,10 @@ if (curA.equals("오후") && curHour == 12) {
 }</code></pre>
 
 ### 2. Matching Regular Expression
+? - Words with more than 0<br/>
+[0-9] - 0 ~ 9<br/>
+| - OR
+
 >### Korean(한국어)
      Ex) 5월 4일 오후 3시 50분
 
