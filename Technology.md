@@ -10,5 +10,5 @@
 
      * Used to extract the time expression from the user's utterance.
      * You can learn how to use regular expressions in the links below.
-          * https://cloud.google.com/speech-to-text/ (링크 수정 부탁드립니다)
+          * http://highcode.tistory.com/6
 
