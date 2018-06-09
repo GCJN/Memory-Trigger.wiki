@@ -53,10 +53,10 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 
 ### 3. Apply Time Information
-> checkExtract1() - If the time expression extracted from the voice contains information for " month " and " day " in order, this method extracts the time expression and assigns it to the set time value.<br/>
-> atTime() - This method is not affected by the current time and applies the computation of the time expression of the extracted time if it is determined. ex) 오후 4시, 4 pm<br/>
-> compareMonth() - Determine if it is this year or next year.<br/>
-> changeDate() - Changed Calculated Date.<br/>
+> **checkExtract1()** - If the time expression extracted from the voice contains information for " month " and " day " in order, this method extracts the time expression and assigns it to the set time value.<br/>
+> **atTime()** - This method is not affected by the current time and applies the computation of the time expression of the extracted time if it is determined. ex) 오후 4시, 4 pm<br/>
+> **compareMonth()** - Determine if it is this year or next year.<br/>
+> **changeDate()** - Changed Calculated Date.<br/>
 
 >### Korean(한국어)
 <pre><code>public boolean checkExtract1(String searchTarget, String regex) {        
