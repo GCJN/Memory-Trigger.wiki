@@ -35,9 +35,9 @@ if (curA.equals("오후") && curHour == 12) {
 }</code></pre>
 
 ### 2. Matching Regular Expression
->? - Words with more than 0<br/>
->[0-9] - 0 ~ 9<br/>
->| - OR
+>**?** - Words with more than 0<br/>
+>**[0-9]** - 0 ~ 9<br/>
+>**|** - OR
 
 >### Korean(한국어)
      Ex) 5월 4일 오후 3시 50분
