@@ -3,7 +3,7 @@
 >2. Matching Regular Expression 
 >3. Apply Time information
 
-### - Preprocessing(전처리)
+### 1. Preprocessing(전처리)
 >Gets the current time through Date Class.<br/>
 >Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.<br/>
 >Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
@@ -35,7 +35,7 @@
             curHour += 12;
         }</code></pre>
 
-### - Matching Regular Expression
+### 2. Matching Regular Expression
 >### Korean(한국어)
      Ex) 5월 4일 오후 3시 50분
 
@@ -49,6 +49,6 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 <pre><code>regex = "(january|february|march|april|may|june|july|august|september|october|november|december) ([1-3]?[0-9]) ([1]?[0-9]):([0-5]?[0-9]) (a.m.|p.m.|am|pm)";
 if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 
-### - Apply Time Information
+### 3. Apply Time Information
 
 
