@@ -33,7 +33,9 @@
 
 ### - Matching Regular Expression
 >### Korean(한국어)
-     * 
+     Ex) 5월 4일 오후 3시 50분
+     <pre><cod>regex = "다? ?다음 ?주 ?(월|화|수|목|금|토|일) ?요 ?일 ?(오 ?전|오 ?후)? ?([1-2]?[0-9]) ?시 ?([1-5]?[0-9]) ?분";
+    if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 
 
 >### English(영어)
