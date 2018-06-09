@@ -52,7 +52,7 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
 ### 3. Apply Time Information
 >### Korean(한국어)
 <pre><code>public boolean checkExtract1(String searchTarget, String regex) {        
- Pattern pattern = Pattern.compile(regex);
+        Pattern pattern = Pattern.compile(regex);
         Matcher matcher = pattern.matcher(searchTarget);
 
         boolean isExtracted = false;
@@ -65,8 +65,6 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
             isExtracted = true;
 
             result = matcher.group(0);
-//            temp = result.trim().split("시간|분");
-//            addTime(0, Integer.parseInt(temp[0].trim()), Integer.parseInt(temp[1].trim()));
             result = result.replaceAll("오전", "");
             result = result.replaceAll("오후", "");
             temp = result.replaceAll(" ", "").split("월|일|시|분");
@@ -87,5 +85,4 @@ if (checkExtract1(searchTarget, regex)) return true;</code></pre>
                 atTime(curYear, Integer.parseInt(temp[0]), Integer.parseInt(temp[1]), Integer.parseInt(temp[2]), Integer.parseInt(temp[3]));
         }
         return isExtracted;
-    }
-
+    }</code></pre>
