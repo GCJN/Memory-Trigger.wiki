@@ -1,2 +1,2 @@
-* ## Korean
-* ## English
+* *Korean*
+* *English*
