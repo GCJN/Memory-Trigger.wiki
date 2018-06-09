@@ -6,11 +6,11 @@
 ### Preprocessing(전처리)
 
 <pre><code>Date date = new Date();
-        SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a"); //현재 날짜
+        SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
         String tempTime = sdf.format(date);
         String temp[] = tempTime.split(":");
 
-        //현재 날짜를 초기화해준다.
+        //Initialize Current Date
         curYear = Integer.parseInt(temp[0]);
         curMonth = Integer.parseInt(temp[1]);
         curDay = Integer.parseInt(temp[2]);
@@ -18,12 +18,11 @@
         curMinute = Integer.parseInt(temp[4]);
         //curSecond = Integer.parseInt(temp[5]);
 
-        curA = temp[6];
-        //calA = temp[6]; //오전을 기본값으로 두고 있었기에 에러가 났으므로 수정함.
+        curA = temp[6]; //AM,PM
 
-        //24시간 기준으로 오전과 오후를 나눈다
+        //24 hours
         if (curA.equals("오전") && curHour == 12) {
-            curHour = 0; //0시
+            curHour = 0;
         }
 
         if (curA.equals("오후") && curHour == 12) {
