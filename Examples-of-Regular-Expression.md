@@ -4,8 +4,8 @@
 >3. Apply Time information
 
 ### - Preprocessing(전처리)
-Gets the current time through Date Class.
-Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.
+Gets the current time through Date Class.<br/>
+Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.<br/>
 Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
 
 
