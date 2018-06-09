@@ -1,6 +1,8 @@
 ## Structure
 
-<img src="https://user-images.githubusercontent.com/40106220/41194222-f33802a6-6c52-11e8-8c45-aee32e01e42b.png" width="650" height="500">
+<img src="https://user-images.githubusercontent.com/40106220/41194230-24222ba8-6c53-11e8-87a5-cb8ba7811a9a.png" width="650" height="500">
+
+
 
 This program can be divided into two stages:  recognizing user utterance voice, and analyzing time expression.
 
