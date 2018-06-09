@@ -4,10 +4,12 @@
 >3. Apply Time information
 
 ### - Preprocessing(전처리)
-<p>Gets the current time through Date Class.\n
+Gets the current time through Date Class.
+
 Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'
+
 Initialize 6 variables (Year, Month, Day, Hour, Minute, Second, AM/PM)
-</p>
+
 
 <pre><code>Date date = new Date();
         SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
