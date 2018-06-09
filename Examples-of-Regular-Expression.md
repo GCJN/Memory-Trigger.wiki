@@ -4,7 +4,7 @@
 3. Apply Time information
 
 ### Preprocessing(전처리)
-
+설명쓰기
 <pre><code>Date date = new Date();
         SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
         String tempTime = sdf.format(date);
@@ -31,7 +31,9 @@
             curHour += 12;
         }</code></pre>
 
-### Korean(한국어)
+### Matching Regular Expression
+
+>>### Korean(한국어)
      * 
 
 
