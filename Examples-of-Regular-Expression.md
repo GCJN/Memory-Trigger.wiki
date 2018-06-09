@@ -1,7 +1,7 @@
 ## How to Extract Time Representations with Regular Expressions
-1. Preprocessing
-2. Matching Regular Expression 
-3. Apply Time information
+>1. Preprocessing
+>2. Matching Regular Expression 
+>3. Apply Time information
 
 ### Preprocessing(전처리)
 설명쓰기
