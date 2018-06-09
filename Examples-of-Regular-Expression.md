@@ -5,10 +5,8 @@
 
 ### - Preprocessing(전처리)
 Gets the current time through Date Class.
-
-Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'
-
-Initialize 6 variables (Year, Month, Day, Hour, Minute, Second, AM/PM)
+Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.
+Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
 
 
 <pre><code>Date date = new Date();
