@@ -4,7 +4,7 @@
 >3. Apply Time information
 
 ### - Preprocessing(전처리)
-<p>Gets the current time through Date Class.
+<p>Gets the current time through Date Class.\n
 Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'
 Initialize 6 variables (Year, Month, Day, Hour, Minute, Second, AM/PM)
 </p>
