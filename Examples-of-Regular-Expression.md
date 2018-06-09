@@ -5,8 +5,7 @@
 
 ### Preprocessing(전처리)
 
-
-     <pre><code> Date date = new Date();
+<pre><code>Date date = new Date();
         SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a"); //현재 날짜
         String tempTime = sdf.format(date);
         String temp[] = tempTime.split(":");
@@ -31,7 +30,8 @@
             curHour = 12;
         } else if (curA.equals("오후")) {
             curHour += 12;
-        } </code></pre>
+        }</code></pre>
+
 ### Korean(한국어)
      * 
 
