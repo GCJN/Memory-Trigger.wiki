@@ -1,12 +1,12 @@
 ## How to Extract Time Representations with Regular Expressions
->1. Preprocessing
->2. Matching Regular Expression 
->3. Apply Time information
+> 1. Preprocessing
+> 2. Matching Regular Expression 
+> 3. Apply Time information
 
 ### 1. Preprocessing(전처리)
->Gets the current time information through Date Class.<br/>
->Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.<br/>
->Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
+> Gets the current time information through Date Class.<br/>
+> Time Simple Format is 'yy:MM:dd:hh:mm:ss:a'.<br/>
+> Initialize 6 variables. (Year, Month, Day, Hour, Minute, Second, AM/PM)
 
 <pre><code>Date date = new Date();
 SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
