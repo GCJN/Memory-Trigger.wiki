@@ -3,7 +3,7 @@
 >2. Matching Regular Expression 
 >3. Apply Time information
 
-### Preprocessing(전처리)
+### - Preprocessing(전처리)
 설명쓰기
 <pre><code>Date date = new Date();
         SimpleDateFormat sdf = new SimpleDateFormat("yy:MM:dd:hh:mm:ss:a");
@@ -31,8 +31,10 @@
             curHour += 12;
         }</code></pre>
 
-### Matching Regular Expression
+### - Matching Regular Expression
 
+
+### - Apply Time Information
 >>### Korean(한국어)
      * 
 
