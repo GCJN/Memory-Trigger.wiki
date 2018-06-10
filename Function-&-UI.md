@@ -8,8 +8,7 @@
 
 ## UI
 
-<img src="https://user-images.githubusercontent.com/40106220/41199766-9c36eaa0-6cd2-11e8-903f-48cd311384be.png" width="650" height="500">
-
+![2](https://user-images.githubusercontent.com/23079095/41201954-a1fe1ac4-6cfc-11e8-876a-f0f5d6af3b79.PNG)
 
 ## Voice Memo
 
