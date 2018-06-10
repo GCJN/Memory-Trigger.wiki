@@ -6,4 +6,9 @@ In addition, we want to help user's memorizing but we also thought it is not rig
 
 Memory Trigger automatically classifies and stores 'Things to remeber' in the user's utterance by presence or absence of the time expression. Users can receive reminders if it have a time expression. And also user can remind themselves if it does not have time expressions by checking the apps.
 
-Memory Trigger works on Android OS and are written in JAVA and XML. To convert the user's utterance to Text, we used the the Google STT API and regular expression to extract the time expression.
+Memory Trigger works on Android OS and are written in JAVA and XML. To convert the user's utterance to Text, we used the the Google STT API and regular expression to extract the time expression.<br/>
+
+## **Korea Version Demo**
+[![Video Label](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/1FkiHJOKEpw?t=0s) Video Label
+## **English Version Demo**
+[![Video Label](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/uLR1RNqJ1Mw?t=0s) Video Label
