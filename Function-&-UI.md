@@ -14,6 +14,9 @@
 
 ![1](https://user-images.githubusercontent.com/23079095/41201919-e222171e-6cfb-11e8-8e52-f2a1fc351f4e.PNG)
 
-## Memo list & Remind
+## Memo list
 
-<img src="https://user-images.githubusercontent.com/40106220/41199893-0ed9ed80-6cd5-11e8-8cf7-0c476cecd59d.png" width="650" height="500">
+![3](https://user-images.githubusercontent.com/23079095/41202002-d410c862-6cfd-11e8-9e65-7c92bd4c0d78.PNG)
+
+## Remind
+
