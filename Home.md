@@ -13,3 +13,16 @@ Memory Trigger works on Android OS and are written in JAVA and XML. To convert t
 
 ## **View English Version Demo Click**
 [![Video Label](http://img.youtube.com/vi/vD00JKG2bSo/0.jpg)](https://youtu.be/vD00JKG2bSo?t=0s) 
+
+
+***
+## Member Information
+* 박재성 
+     * Email : tmakdlfwotjd@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/pjs3065
+* 이상원 
+     * Email : yohan5050@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/yohan5050
+* 장재나
+     * Email : jaena96@gc.gachon.ac.kr
+     * GitHub Address : https://github.com/Jaena
