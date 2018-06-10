@@ -8,5 +8,7 @@ Memory Trigger automatically classifies and stores 'Things to remeber' in the us
 
 Memory Trigger works on Android OS and are written in JAVA and XML. To convert the user's utterance to Text, we used the the Google STT API and regular expression to extract the time expression.<br/>
 
+***
+
 ## **Korea Version Demo**
 (https://youtu.be/1FkiHJOKEpw?t=0s)
