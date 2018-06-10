@@ -17,4 +17,4 @@
 
 ## Memo list & Remind
 
-<img src="https://user-images.githubusercontent.com/40106220/41199886-df8eba42-6cd4-11e8-8e15-cfcf25d15fbd.png" width="650" height="500">
+<img src="" width="650" height="500">
